@@ -1,0 +1,131 @@
+body {
+  background: linear-gradient(135deg, #eceff1, #f9fbfc);
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 30px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 15px;
+}
+
+.card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+  border-bottom: 1px solid #e0e0e0;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  background: #fff;
+  padding: 16px;
+}
+
+.card-title {
+  color: #0078d7;
+  font-weight: 600;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  font-size: 0.9rem;
+}
+
+.btn-warning {
+  background: #f7c948;
+  color: #000;
+}
+
+.btn-warning:hover {
+  background: #ffd65c;
+}
+
+.btn-danger {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background: #ff5c4d;
+}
+
+#addBtn, #updateBtn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+#addBtn {
+  background: #0078d7;
+  color: #fff;
+}
+
+#addBtn:hover {
+  background: #2196f3;
+}
+
+#updateBtn {
+  background: #f7c948;
+  color: #000;
+}
+
+#updateBtn:hover {
+  background: #ffd65c;
+}
+
+#searchInput {
+  border-radius: 8px;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  width: 100%;
+  margin-bottom: 20px;
+  outline: none;
+  background: #fff;
+  color: #333;
+  transition: box-shadow 0.2s ease;
+}
+
+#searchInput:focus {
+  box-shadow: 0 0 5px #0078d7;
+}
+
+#productData {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.text-muted {
+  color: #888 !important;
+  font-weight: 500;
+}
